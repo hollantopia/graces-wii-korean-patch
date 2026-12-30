@@ -1,0 +1,8 @@
+*.iso
+*.wbfs
+*.rvz
+*.xdelta
+*.exe
+dist/
+test/
+work/
